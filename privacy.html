@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>개인정보 처리방침 - 콘티곰</title>
+    <title>콘티곰 개인정보 처리방침 - 콘티곰</title>
     <style>
         :root {
             --gold: #D9A521;
@@ -33,56 +33,121 @@
         ul { padding-left: 20px; }
         li { margin-bottom: 8px; }
         a { color: var(--gold); }
+            h3 { font-size: 16px; font-weight: 700; margin: 24px 0 8px; color: var(--text); }
+        strong { color: var(--text); }
+        table { width: 100%; border-collapse: collapse; margin: 12px 0 20px; font-size: 14px; }
+        th, td { border: 1px solid var(--border); padding: 8px 10px; text-align: left; vertical-align: top; color: var(--text-secondary); }
+        th { color: var(--text); background: rgba(255,255,255,0.04); }
+        code { font-size: 13px; }
+        ol { padding-left: 20px; }
+        hr { border: 0; border-top: 1px solid var(--border); margin: 32px 0; }
+        .links { margin-top: 48px; font-size: 14px; }
     </style>
 </head>
 <body>
     <header>
-        <a href="/" class="back">&larr; 홈으로</a>
+        <a href="./" class="back">&larr; 홈으로</a>
     </header>
-    <div class="content">
-        <h1>개인정보 처리방침</h1>
-        <p class="date">최종 업데이트: 2025년 2월</p>
-
-        <h2>1. 수집하는 정보</h2>
-        <p>콘티곰은 사용자의 개인정보를 최소한으로 수집합니다.</p>
-        <ul>
-            <li><strong>곡 및 셋리스트 데이터</strong>: 사용자가 앱에 입력한 곡 정보, 셋리스트, 악보 이미지는 사용자의 기기와 iCloud 계정에 저장됩니다.</li>
-            <li><strong>iCloud 계정 정보</strong>: 동기화 기능을 위해 Apple iCloud 서비스를 사용합니다. 별도의 계정 생성이 필요하지 않습니다.</li>
-            <li><strong>광고 식별자(IDFA)</strong>: 사용자 동의 시 맞춤형 광고 제공을 위해 사용됩니다.</li>
-        </ul>
-
-        <h2>2. 정보의 사용 목적</h2>
-        <ul>
-            <li>앱 기능 제공 (곡 관리, 셋리스트 구성, 동기화)</li>
-            <li>광고 표시 (Google AdMob)</li>
-            <li>앱 개선 및 오류 수정</li>
-        </ul>
-
-        <h2>3. 제3자 서비스</h2>
-        <p>콘티곰은 다음 제3자 서비스를 사용합니다:</p>
-        <ul>
-            <li><strong>Apple iCloud / CloudKit</strong>: 데이터 동기화 및 공유 기능 (<a href="https://www.apple.com/legal/privacy/" target="_blank">Apple 개인정보 처리방침</a>)</li>
-            <li><strong>Google AdMob</strong>: 광고 서비스 (<a href="https://policies.google.com/privacy" target="_blank">Google 개인정보 처리방침</a>)</li>
-        </ul>
-
-        <h2>4. 데이터 저장 및 보안</h2>
-        <p>모든 사용자 데이터는 사용자의 기기 및 Apple iCloud에 저장됩니다. 개발자는 사용자의 곡, 셋리스트, 악보 데이터에 접근할 수 없습니다.</p>
-
-        <h2>5. 사용자의 권리</h2>
-        <ul>
-            <li>앱을 삭제하여 기기의 모든 데이터를 제거할 수 있습니다.</li>
-            <li>iCloud 설정에서 동기화 데이터를 삭제할 수 있습니다.</li>
-            <li>설정 &gt; 개인정보 보호에서 광고 추적을 거부할 수 있습니다.</li>
-        </ul>
-
-        <h2>6. 아동 보호</h2>
-        <p>콘티곰은 13세 미만 아동의 개인정보를 의도적으로 수집하지 않습니다.</p>
-
-        <h2>7. 변경 사항</h2>
-        <p>본 개인정보 처리방침은 변경될 수 있으며, 변경 시 이 페이지를 통해 공지합니다.</p>
-
-        <h2>8. 문의</h2>
-        <p>개인정보 관련 문의는 <a href="mailto:eunkwanbear@gmail.com">eunkwanbear@gmail.com</a>으로 연락주세요.</p>
-    </div>
+    <main class="content">
+<h1>콘티곰 개인정보 처리방침</h1>
+<p><strong>공고일: 2026년 12월 14일 · 시행일: 콘티곰 3.0 업데이트 출시일</strong></p>
+<p>콘티곰(이하 "앱")을 운영하는 eunkwan.bear(이하 "운영자")는 「개인정보 보호법」 등 관련 법령을 지키며, 이용자의 개인정보를 다음과 같이 처리합니다.</p>
+<h2>1. 한눈에 보기</h2>
+<ul>
+<li>곡·콘티·악보·찬양팀 데이터는 <strong>이용자 본인의 iCloud</strong>에 저장되며, 운영자는 이 내용을 볼 수 없습니다.</li>
+<li>로그인은 <strong>AI 기능을 쓸 때만</strong> 필요합니다. 로그인하지 않으면 운영자 서버에 개인정보를 보내지 않습니다.</li>
+<li>Apple로 로그인할 때 <strong>이름과 이메일을 받지 않습니다.</strong></li>
+<li>광고를 표시하지 않고, 이용자를 추적하지 않으며, 개인정보를 판매하지 않습니다.</li>
+</ul>
+<h2>2. 처리하는 개인정보와 목적</h2>
+<h3>가. 로그인 없이 쓰는 기능</h3>
+<table><thead><tr><th>정보</th><th>저장 위치</th><th>목적</th></tr></thead><tbody>
+<tr><td>곡·콘티·악보 이미지·필기·태그·폴더 등 입력한 내용</td><td>이용자 기기와 이용자의 iCloud(Apple CloudKit 비공개 저장소)</td><td>앱 기능, 기기 간 동기화</td></tr>
+<tr><td>찬양팀 자료(팀 이름, 팀원 표시 이름, 팀 곡·콘티, 변경 기록)</td><td>팀을 만든 사람의 iCloud, CloudKit 공유로 초대받은 팀원에게만 공유</td><td>찬양팀 협업</td></tr>
+<tr><td>공유 링크로 공유한 곡·콘티(악보 이미지 포함)</td><td>Apple CloudKit 공용 저장소. <strong>링크를 아는 사람은 누구나 볼 수 있습니다</strong></td><td>링크 공유</td></tr>
+</tbody></table>
+<p>위 정보는 Apple이 처리하며 운영자는 접근할 수 없습니다. Apple의 처리는 Apple 개인정보 처리방침을 따릅니다.</p>
+<h3>나. AI 기능(로그인한 경우)</h3>
+<table><thead><tr><th>정보</th><th>목적</th></tr></thead><tbody>
+<tr><td>계정 식별자: Firebase 사용자 ID, Apple이 제공하는 사용자 식별자, 사용자 코드('내 ID', 8자리)</td><td>로그인, 코인 지갑 연결, 문의 응대·코인 지급 시 본인 확인</td></tr>
+<tr><td>코인 잔액, 코인 내역(지급·사용·구매·환불, 일시)</td><td>코인 관리, 고객 문의·분쟁 대응</td></tr>
+<tr><td>구독 상태(상품, 만료일, 다음 지급일)</td><td>구독 코인 지급</td></tr>
+<tr><td>결제 정보: 상품 ID, 거래 ID, 결제 환경(실제/테스트), 결제 일시</td><td>구매 확인, 코인 지급, 환불 처리</td></tr>
+<tr><td>분석을 요청한 유튜브 영상 ID와 요청 일시</td><td>같은 영상 다시 보기(무료), 분석 기록</td></tr>
+<tr><td>이용 기록: 분석 출처(새 분석/저장된 결과), 처리량(토큰 수), 처리 비용, 사용한 AI 모델</td><td>비용 관리, 서비스 개선, 부정 이용 방지</td></tr>
+<tr><td>문의 시: 이메일 주소, 문의 내용, 앱이 미리 채운 내 ID·앱 버전·iOS 버전</td><td>문의 응대</td></tr>
+<tr><td>서비스 이용 중 자동 생성되는 접속 기록(접속 일시, IP 주소 등)</td><td>보안, 오류 확인 — 서버 로그는 30일 뒤 자동 삭제, 로그인 서비스의 IP 기록은 몇 주간 보관(Google 정책)</td></tr>
+</tbody></table>
+<ul>
+<li><strong>카드 번호 등 결제 수단 정보는 받지 않습니다.</strong> 결제는 Apple이 처리합니다.</li>
+<li>유튜브 영상을 내려받거나 저장하지 않습니다. 영상 링크를 AI 서비스에 전달해 곡 구조만 분석합니다.</li>
+<li>영상별 분석 결과(곡 구조·구간 시간 등)는 <strong>개인과 연결하지 않은 형태로</strong> 공용 분석 결과 저장소에 보관되며, 같은 영상을 분석하는 다른 이용자에게 제공될 수 있습니다.</li>
+</ul>
+<h3>다. 사진 보관함 접근</h3>
+<p>악보 이미지를 가져오거나 이미지를 저장할 때만, 이용자가 허용한 경우에 사용합니다. 사진은 운영자 서버로 보내지 않습니다.</p>
+<h2>3. 보유 기간과 파기</h2>
+<ul>
+<li><strong>계정 삭제(앱 &gt; 설정 &gt; 내 코인 &gt; 계정 삭제) 시 지체 없이 파기합니다:</strong> 계정 식별자, 코인 잔액·내역, 구독 상태, 분석 기록, 이용 기록.</li>
+<li>다만 다음은 예외로 보관합니다.</li>
+<ul>
+<li><strong>부정 이용 방지:</strong> Apple 사용자 식별자를 되돌릴 수 없게 변환한 값(해시)과 무료 코인 지급 여부 — 탈퇴 후 재가입으로 무료 코인을 반복해 받는 것을 막기 위해 서비스를 운영하는 동안 보관하고, 서비스 종료 시 파기합니다.</li>
+<li><strong>탈퇴 처리 기록:</strong> 계정 식별자와 탈퇴 일시 — 탈퇴 후에도 남은 구독의 결제 알림이 올 수 있어, 계정이 되살아나지 않도록 2년간 보관합니다.</li>
+<li><strong>결제 기록:</strong> 「전자상거래 등에서의 소비자보호에 관한 법률」에 따라 대금 결제 기록(상품, 거래 ID, 코인 수, 일시)을 <strong>이용자 식별자를 되돌릴 수 없게 바꾼 형태로</strong> 5년간 보관합니다(법령상 보관 의무가 없는 경우에도 결제 분쟁 대응을 위해 같은 기간 보관).</li>
+<li>보관 기간이 지난 기록은 매달 자동으로 삭제합니다.</li>
+<li>이메일로 받은 문의는 처리가 끝난 뒤 3년간 보관 후 삭제합니다(소비자 불만·분쟁 처리 기록).</li>
+</ul>
+<li>공용 분석 결과(영상 ID와 곡 구조)는 개인정보가 아니므로 계정 삭제와 관계없이 보관합니다.</li>
+<li>앱을 지우면 기기의 데이터가 삭제됩니다. iCloud의 데이터는 iPhone 설정 &gt; 내 이름 &gt; iCloud에서 삭제할 수 있습니다.</li>
+<li>파기 방법: 전자 파일은 복구할 수 없는 방법으로 삭제합니다.</li>
+</ul>
+<h2>4. 개인정보 처리 위탁</h2>
+<table><thead><tr><th>받는 곳</th><th>위탁 업무</th></tr></thead><tbody>
+<tr><td>Google LLC (Firebase Authentication, Cloud Firestore, Cloud Functions)</td><td>로그인, 코인·이용 기록 저장, 서버 처리</td></tr>
+<tr><td>Google LLC (Gemini API)</td><td>유튜브 영상 링크로 곡 구조 분석</td></tr>
+<tr><td>RevenueCat, Inc.</td><td>앱 내 구입·구독 확인과 상태 관리</td></tr>
+<tr><td>Apple Inc.</td><td>Apple 로그인, 앱 내 결제, iCloud 저장</td></tr>
+</tbody></table>
+<p>운영자는 위 업체 외에 개인정보를 제3자에게 제공하지 않습니다. 법령에 따른 요청이 있는 경우는 예외입니다.</p>
+<h2>5. 개인정보의 국외 이전</h2>
+<table><thead><tr><th>이전받는 자</th><th>국가</th><th>항목</th><th>시기·방법</th><th>목적</th><th>보유 기간</th></tr></thead><tbody>
+<tr><td>Google LLC</td><td>대한민국(서울 리전)에 저장. 로그인(Firebase Authentication)은 미국에서 처리</td><td>2-나의 항목</td><td>로그인·AI 기능 이용 시 네트워크 전송</td><td>2-나의 목적</td><td>3번과 같음</td></tr>
+<tr><td>Google LLC (Gemini API)</td><td>미국 등 Google 시설이 있는 국가(일시 저장·캐시)</td><td>유튜브 영상 링크(계정 정보 없음)</td><td>분석 요청 시 전송</td><td>곡 구조 분석</td><td>유료 API 조건: 제품 개선(학습)에 쓰지 않으며, 부정 이용 감지를 위해 제한된 기간만 기록</td></tr>
+<tr><td>RevenueCat, Inc.</td><td>미국</td><td>계정 식별자, 구매·구독 정보</td><td>구매 시 전송</td><td>결제 확인</td><td>RevenueCat 정책에 따름</td></tr>
+</tbody></table>
+<p>이전을 원하지 않으면 로그인·AI 기능을 쓰지 않으면 됩니다. 이 경우 AI 기능을 제외한 앱의 모든 기능은 그대로 쓸 수 있습니다.</p>
+<h2>6. 이용자의 권리</h2>
+<ul>
+<li>언제든지 개인정보 열람·정정·삭제·처리정지를 요청할 수 있습니다.</li>
+<li>코인 내역은 앱의 '내 코인'에서 볼 수 있고, 계정 삭제도 앱에서 바로 할 수 있습니다.</li>
+<li>그 밖의 요청은 10번 연락처로 보내 주시면 지체 없이 처리합니다.</li>
+<li>구독 해지는 App Store 구독 관리에서 따로 해야 합니다(계정을 삭제해도 구독은 자동으로 해지되지 않습니다).</li>
+</ul>
+<h2>7. 안전성 확보 조치</h2>
+<ul>
+<li>코인 잔액과 기록은 서버만 바꿀 수 있고, 앱은 자기 정보만 읽을 수 있도록 접근 규칙을 적용합니다.</li>
+<li>비밀 키는 서버의 비밀 저장소에만 두고 앱에 넣지 않습니다.</li>
+<li>통신은 암호화(HTTPS)됩니다.</li>
+</ul>
+<h2>8. 자동 수집 장치</h2>
+<p>앱은 쿠키나 광고 식별자를 사용하지 않습니다.</p>
+<h2>9. 아동의 개인정보</h2>
+<p>만 14세 미만 아동은 AI 기능(로그인)을 이용할 수 없으며, 로그인 화면에 이를 알립니다. 만 14세 미만 아동의 개인정보가 수집된 사실을 알게 되면 지체 없이 삭제합니다.</p>
+<h2>10. 개인정보 보호책임자와 문의</h2>
+<ul>
+<li>개인정보 보호책임자: eunkwan.bear</li>
+<li>이메일: eunkwanbear@gmail.com</li>
+</ul>
+<p>개인정보 침해에 대한 신고·상담은 아래 기관에도 할 수 있습니다.</p>
+<ul>
+<li>개인정보침해신고센터 (privacy.kisa.or.kr / 국번 없이 118)</li>
+<li>개인정보분쟁조정위원회 (www.kopico.go.kr / 1833-6972)</li>
+</ul>
+<h2>11. 변경</h2>
+<p>이 방침이 바뀌면 시행 7일 전(이용자에게 불리한 변경은 30일 전)부터 이 페이지와 앱 안에서 알립니다.</p>
+<ul>
+<li>이전 방침: 2025년 2월판</li>
+</ul>
+        <p class="links"><a href="terms.html">서비스 이용약관</a></p>
+    </main>
 </body>
 </html>
